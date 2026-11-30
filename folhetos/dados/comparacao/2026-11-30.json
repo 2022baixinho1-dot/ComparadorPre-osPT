@@ -1,0 +1,36 @@
+[
+  {
+    "produtos": {
+      "aldi": {
+        "nome": "SEASONS BEST ® Dinheiro de Chocolate",
+        "preco_hoje": 1.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 76.36363636363636
+    }
+  },
+  {
+    "produtos": {
+      "aldi": {
+        "nome": "NUTELLA Creme para Barrar",
+        "preco_hoje": 3.29
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": {
+      "loja": "lidl",
+      "preco": 0.99,
+      "a_partir_de": "2026-12-04"
+    },
+    "pontuacoes_correspondencia": {
+      "aldi": 80.95238095238095
+    }
+  }
+]
