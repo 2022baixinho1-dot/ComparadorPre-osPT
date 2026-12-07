@@ -1,0 +1,116 @@
+[
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "DELUXE Rolo de Carne Misto com Queijo de Cabra e Cebola Caramelizada",
+        "preco_hoje": 8.99
+      },
+      "aldi": {
+        "nome": "Rolo de Carne de Porco com Queijo e Fiambre",
+        "preco_hoje": 5.1
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 3.89,
+    "poupanca_pct": 43.3,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 78.78787878787878
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "capa do folheto. Disponíveis durante todo o Natal MON CHÉR Bombons de Chocolate com Licor",
+        "preco_hoje": 7.49
+      },
+      "aldi": {
+        "nome": "Contém álcool MON CHERI Bombons de Chocolate com Licor",
+        "preco_hoje": 4.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 2.5,
+    "poupanca_pct": 33.4,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 77.27272727272728
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "FAVORINA Panettone Clássico",
+        "preco_hoje": 6.99
+      },
+      "aldi": {
+        "nome": "PRESENTES PARA TODOS AO MELHOR PREÇO GOURMET FINEST CUISINE ® Panettone Clássico",
+        "preco_hoje": 5.59
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 1.4,
+    "poupanca_pct": 20.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 80.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Sempre disponível MILBONA Queijo Flamengo em Fatias/ Pack Familiar",
+        "preco_hoje": 2.79
+      },
+      "aldi": {
+        "nome": "C ° TERRA NOSTRA Queijo Flamengo em Fatias",
+        "preco_hoje": 2.29
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.5,
+    "poupanca_pct": 17.9,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 76.92307692307692
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Sempre disponível PLANTA Creme Vegetal",
+        "preco_hoje": 2.96
+      },
+      "aldi": {
+        "nome": ".07 C ° PLANTA Creme Vegetal",
+        "preco_hoje": 2.96
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 86.95652173913044
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "CY CMY K AF KV DELTA TEKA_170280mm HQ.pdf 1 04/12/26 08:12 MIMOSA Leite Magro/ Meio-gordo",
+        "preco_hoje": 0.89
+      },
+      "aldi": {
+        "nome": "MIMOSA Leite Meio-gordo",
+        "preco_hoje": 0.89
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  }
+]

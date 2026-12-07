@@ -1,0 +1,59 @@
+{
+  "data_execucao": "2026-12-07",
+  "categoria": "semanal",
+  "folheto": "outono-Inverno",
+  "valido_de": "2026-11-30",
+  "valido_ate": "2027-07-31",
+  "total_produtos": 7,
+  "produtos": [
+    {
+      "nome": "NG™ ECOVERO™), 28% poliéster, 22% poliamida Tam. S ao L consoante modelo A partir de 27/11",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-11-30",
+      "valido_ate": "2027-07-31"
+    },
+    {
+      "nome": "Cada par ESMARA Ténis Tam. 36 ao 40 A partir de 18/1",
+      "preco": "343087.99",
+      "preco_unidade": null,
+      "valido_de": "2026-11-30",
+      "valido_ate": "2027-07-31"
+    },
+    {
+      "nome": "Cada par",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-11-30",
+      "valido_ate": "2027-07-31"
+    },
+    {
+      "nome": "Cada par sai a 1€",
+      "preco": "19.99",
+      "preco_unidade": null,
+      "valido_de": "2026-11-30",
+      "valido_ate": "2027-07-31"
+    },
+    {
+      "nome": "1 A partir de 27/11 nº523947 ESSENCIAIS COM EXTRA CONFORTO ROUPA DE DORMIR E INTERIOR 33 —",
+      "preco": "6.99",
+      "preco_unidade": null,
+      "valido_de": "2026-11-30",
+      "valido_ate": "2027-07-31"
+    },
+    {
+      "nome": "Cada par ESMARA Pantufas de Natal para Senhora Tam. 36 ao 41 A partir de 4/12",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-11-30",
+      "valido_ate": "2027-07-31"
+    },
+    {
+      "nome": "Cada par ESMARA Pantufas para Senhora Tam. 37 ao 41 A partir de 27/11",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-11-30",
+      "valido_ate": "2027-07-31"
+    }
+  ]
+}
