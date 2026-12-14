@@ -1,0 +1,249 @@
+[
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "DELUXE Maminha de Bovino Recheada com Queijo e Bacon e Orégãos",
+        "preco_hoje": 19.99
+      },
+      "aldi": {
+        "nome": "Hambúrgueres de Bovino com Queijo e Bacon",
+        "preco_hoje": 3.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 16.0,
+    "poupanca_pct": 80.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 81.15942028985508
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "ESPORÃO Azeite Virgem Extra",
+        "preco_hoje": 14.59
+      },
+      "aldi": {
+        "nome": "SPECIAL ® Gressinos Sortido: cebola caramelizada, azeite virgem extra ou caril;",
+        "preco_hoje": 1.49
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 13.1,
+    "poupanca_pct": 89.8,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 82.6086956521739
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "GALLO Azeite Virgem Extra Clássico",
+        "preco_hoje": 16.49
+      },
+      "aldi": {
+        "nome": "SENHOR DO LAGAR ® Azeite Virgem Extra Clássico",
+        "preco_hoje": 10.79
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 5.7,
+    "poupanca_pct": 34.6,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 90.3225806451613
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Sempre disponível",
+        "preco_hoje": 0.33
+      },
+      "aldi": {
+        "nome": "o em Vácuo *Face ao PVP/kg do formato regular, sempre disponível A - P 2 R 0 O V % EIT * A",
+        "preco_hoje": 3.99
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 3.66,
+    "poupanca_pct": 91.7,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "OLIVEIRA DA SERRA Azeite Virgem Extra Clássico",
+        "preco_hoje": 5.49
+      },
+      "aldi": {
+        "nome": "OLIVEIRA DA SERRA Azeite Virgem Extra Ouro",
+        "preco_hoje": 6.19
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 0.7,
+    "poupanca_pct": 11.3,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 93.67088607594937
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Sempre disponível BRANCA DE NEVE Farinha Fina com Fermento",
+        "preco_hoje": 1.09
+      },
+      "aldi": {
+        "nome": "BRANCA DE NEVE Farinha",
+        "preco_hoje": 1.39
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 0.3,
+    "poupanca_pct": 21.6,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Sempre disponível TERRA NOSTRA Manteiga dos Açores com Sal",
+        "preco_hoje": 2.45
+      },
+      "aldi": {
+        "nome": "C ° MIMOSA Manteiga com Sal",
+        "preco_hoje": 2.19
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.26,
+    "poupanca_pct": 10.6,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 78.04878048780488
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": ".99 Sempre disponível MIMOSA Nata Cremosa",
+        "preco_hoje": 0.79
+      },
+      "aldi": {
+        "nome": "MIMOSA Nata Cremosa",
+        "preco_hoje": 0.91
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 0.12,
+    "poupanca_pct": 13.2,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "GRESSO Leite Magro/ Meio-gordo",
+        "preco_hoje": 0.86
+      },
+      "aldi": {
+        "nome": ". GRESSO Leite Meio-gordo",
+        "preco_hoje": 0.87
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 0.01,
+    "poupanca_pct": 1.1,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 95.83333333333333
+    }
+  },
+  {
+    "produtos": {
+      "aldi": {
+        "nome": "Bolo Rei",
+        "preco_hoje": 3.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": {
+      "loja": "lidl",
+      "preco": 0.88,
+      "a_partir_de": "2026-12-18"
+    },
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  },
+  {
+    "produtos": {
+      "aldi": {
+        "nome": "Ø 12 cm 1 x semana interior semissombra GARDENLINE ® Mini Suculenta Dourada de Natal Vaso",
+        "preco_hoje": 4.49
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": {
+      "loja": "lidl",
+      "preco": 3.99,
+      "a_partir_de": "2026-12-18"
+    },
+    "pontuacoes_correspondencia": {
+      "aldi": 76.19047619047619
+    }
+  },
+  {
+    "produtos": {
+      "aldi": {
+        "nome": "Mix de Frutos Vermelhos",
+        "preco_hoje": 5.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": {
+      "loja": "lidl",
+      "preco": 1.15,
+      "a_partir_de": "2026-12-18"
+    },
+    "pontuacoes_correspondencia": {
+      "aldi": 90.47619047619048
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "NESTLÉ Nesquik Barra de Cereais",
+        "preco_hoje": 1.99
+      },
+      "aldi": {
+        "nome": "DESCONTO NESTLÉ Cereais Nesquik",
+        "preco_hoje": 1.99
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 83.01886792452831
+    }
+  }
+]

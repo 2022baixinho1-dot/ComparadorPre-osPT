@@ -1,0 +1,402 @@
+{
+  "data_execucao": "2026-12-14",
+  "categoria": "fim-de-semana",
+  "folheto": "A partir de 18/12",
+  "valido_de": "2026-12-18",
+  "valido_ate": "2026-12-20",
+  "total_produtos": 56,
+  "produtos": [
+    {
+      "nome": "Sempre disponível",
+      "preco": "0.88",
+      "preco_unidade": "17,13€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "e promoções válidas pelo período indicado nos artigos assinalados, salvo erro tipográfico.",
+      "preco": "7.89",
+      "preco_unidade": "1,44€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Banana",
+      "preco": "1.49",
+      "preco_unidade": "1,49€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível OCEAN SEA Bacalhau Posta Média",
+      "preco": "8.79",
+      "preco_unidade": "10,61€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "DO OS CONSUMIDORES** EM **Sabe mais na capa do folheto. FUMADINHO Peito Peru Forno a Lenha",
+      "preco": "7.99",
+      "preco_unidade": "9,93€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível DULANO Salame Extra Fatiado",
+      "preco": "1.05",
+      "preco_unidade": "7,27€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível DELUXE Rissóis de Sapateira para Forno",
+      "preco": "2.35",
+      "preco_unidade": "13,30€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível PHILADELPHIA Queijo de Cabra e Alecrim",
+      "preco": "1.35",
+      "preco_unidade": "12,33€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "re disponível * Na compra de 3 artigos, oferta do artigo de menor valor. FAVORINA Bolo Rei",
+      "preco": "0.88",
+      "preco_unidade": "6,56€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "GUARANÁ Antarctica",
+      "preco": "1.79",
+      "preco_unidade": "1,10€/L",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível ARGUS Cerveja Preta Pack 6x330 ml 1 L =",
+      "preco": "0.95",
+      "preco_unidade": "1,64€/L",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "ponível Poupa ainda mais com Lidl Plus de poupança semanal 67€ GAZELA Sangria Rosé/ Branca",
+      "preco": "3.25",
+      "preco_unidade": "3,99€/L",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível MACIEIRA Cream",
+      "preco": "0.99",
+      "preco_unidade": "20,13€/L",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "indd 1Capa_6F_KW51.indd 1 13/11/2026 08:0313/11/2026 08:03 FAVORINA Pai Natal de Chocolate",
+      "preco": "0.79",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Banana",
+      "preco": "0.99",
+      "preco_unidade": "0,99€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível PÃO DA VILA Bolo Imperador de Chocolate",
+      "preco": "11.99",
+      "preco_unidade": "17,13€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "el. 3 51/2026 - T.P. Plantas e flores cheias de frescura! Molho de Ilex/ Azevinho Nacional",
+      "preco": "3.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Bouquet Mix de Natal Nacional",
+      "preco": "6.49",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Planta Ananás Cerâmica Planta de interior Vaso: 12 cm",
+      "preco": "11.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Ramo de Natal",
+      "preco": "3.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "DELUXE Peru Inteiro com Miúdos",
+      "preco": "5.59",
+      "preco_unidade": "5,59€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível Tira de Entrecosto de Porco",
+      "preco": "6.49",
+      "preco_unidade": "6,49€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível Maminha da América do Sul",
+      "preco": "14.39",
+      "preco_unidade": "14,39€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível Perninha de Frango com Pimentão",
+      "preco": "5.99",
+      "preco_unidade": "5,99€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível Bifes de Frango Panados",
+      "preco": "6.89",
+      "preco_unidade": "13,78€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível OCEAN SEA Miolo de Camarão 80/ 100",
+      "preco": "2.85",
+      "preco_unidade": "11,40€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível OCEAN SEA Salmão Selvagem à Posta",
+      "preco": "8.79",
+      "preco_unidade": "8,79€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível CHEF SELECT Salada Ibérica XXL",
+      "preco": "1.39",
+      "preco_unidade": "6,95€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "MILBONA Iogurte Líquido Magro de Frutos Vermelhos Pack 4x160 g 1 kg =",
+      "preco": "1.15",
+      "preco_unidade": "1,80€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "DELUXE Mousse Speculoos",
+      "preco": "4.99",
+      "preco_unidade": "15,59€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "MATINAL Manteiga Magra",
+      "preco": "6.99",
+      "preco_unidade": "9,96€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "MILBONA Nata UHT para Bater 35% MG",
+      "preco": "0.69",
+      "preco_unidade": "3,45€/L",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "BOM PETISCO Atum em Óleo Vegetal",
+      "preco": "1.20",
+      "preco_unidade": "10,00€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "ri, Raffaello e Ferrero Rocher nº9446/ 8964/ 5908584 2 + 1 Grátis* VEMONDO Bebida de Avelã",
+      "preco": "0.89",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível ALBERGARIA Ginja com Fruto",
+      "preco": "9.49",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível FREEWAY Refrigerante Limão sem Açúcar",
+      "preco": "0.79",
+      "preco_unidade": "0,53€/L",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível FREEWAY Refrigerante Cola 0% Sem Cafeína",
+      "preco": "0.69",
+      "preco_unidade": "0,35€/L",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível NATURIS Água com Gás Sabor a Limão Pack 6x250 ml 1 L =",
+      "preco": "1.79",
+      "preco_unidade": "1,19€/L",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "ace ao produto sempre disponível. 951/2026 - T.P. COLHOGAR Papel Higiénico Cuida & Protege",
+      "preco": "5.95",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "FINISH Ultimate Plus Pastilhas para Máquina de Loiça",
+      "preco": "10.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "ALVAREZ GÓMEZ Coffret Homme Titânio Pack",
+      "preco": "11.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "NIVEA Pack Cocoa Crush Pack",
+      "preco": "16.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Coffret Vela + Difusor Ginger Bread/ Cheiro a Natal Pack",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "3 Velas Aromáticas Pack",
+      "preco": "7.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Vela Aromática Grande Ginger Bread/ Cheiro a Natal Cada unid.",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "AIR W5 Ambientador Jasmim/ Laranja e Canela",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "AIR W5 Ambientador Gengibre",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "UTUR AL-YAQUT Elixir Mulher/ Homem Disponível em diversas variedades Cada pack",
+      "preco": "6.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "L'ORÉAL Elvive Champô / Amaciador Hidra Hialurónico",
+      "preco": "3.95",
+      "preco_unidade": "9,88€/L",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "exa dos pés que melhora a circulação Tamanho máximo do calçado até 46 nº520545 120 kg Max.",
+      "preco": "24.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Cenoura Nacional",
+      "preco": "1.89",
+      "preco_unidade": "17,13€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "DELUXE Peru Inteiro com Miúdos",
+      "preco": "4.99",
+      "preco_unidade": "4,99€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível Bifes de Frango Panados",
+      "preco": "8.49",
+      "preco_unidade": "8,49€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível Gambão Argentino 10/20",
+      "preco": "12.99",
+      "preco_unidade": "12,99€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "MATINAL Manteiga Magra",
+      "preco": "2.49",
+      "preco_unidade": "9,96€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    },
+    {
+      "nome": "Sempre disponível Em artigos selecionados Mon Chéri, Raffaello e Ferrero Rocher",
+      "preco": "1.72",
+      "preco_unidade": "10,00€/KG",
+      "valido_de": "2026-12-18",
+      "valido_ate": "2026-12-20"
+    }
+  ]
+}

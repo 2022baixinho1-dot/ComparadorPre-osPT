@@ -1,0 +1,1639 @@
+{
+  "data_execucao": "2026-12-14",
+  "periodo": "proxima semana",
+  "url_folheto": "https://folhetos.aldi.pt/2026/s51/2026_cw51_we_promotion_aldi-natal-a-precos-baixos/",
+  "total_produtos": 233,
+  "produtos": [
+    {
+      "nome": "20.",
+      "preco": "12.50",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Pernas de Frango com Costa",
+      "preco": "2.49",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": ". Amêijoa Vietnamita",
+      "preco": "1.79",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": ". SUPER PREÇO AMBIANO ® Secador Multistyle Conjunto",
+      "preco": "14.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "POR LITRO TESOUROS DO MAR ® Lombo de Bacalhau",
+      "preco": "11.49",
+      "preco_unidade": "19,15€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "INEST CUISINE ® Polvo Embalagem CASAL GARCIA Vinho Verde Branco DOC Região: Vinhos Verdes;",
+      "preco": "2.99",
+      "preco_unidade": "3,99€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SENHOR DO LAGAR ® Azeite Virgem Extra Clássico",
+      "preco": "10.79",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "2-3 KG",
+      "preco": "10.39",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "kg TAPADA DO BARÃO Vinho Tinto Regional Região: Alentejo;",
+      "preco": "2.49",
+      "preco_unidade": "3,32€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": ". Descobre mais nas págs. 10-13 FERRERO ROCHER Bombons de Chocolate",
+      "preco": "4.99",
+      "preco_unidade": "24,95€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Saco embalado 5 KG",
+      "preco": "3.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Abacate",
+      "preco": "2.29",
+      "preco_unidade": "7,63€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Endívias",
+      "preco": "2.49",
+      "preco_unidade": "6,23€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Dióspiro",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Ø 12 cm 1 x semana interior semissombra GARDENLINE ® Mini Suculenta Dourada de Natal Vaso",
+      "preco": "4.49",
+      "preco_unidade": "1,26€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Vaso",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Fraldinha de Novilho",
+      "preco": "13.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Hambúrgueres de Bovino com Queijo e Bacon",
+      "preco": "3.99",
+      "preco_unidade": "13,30€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Bife da Vazia de Novilho dos Açores",
+      "preco": "5.99",
+      "preco_unidade": "19,97€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Bife do Dianteiro dos Açores",
+      "preco": "3.99",
+      "preco_unidade": "13,30€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Pernil de Porco 4",
+      "preco": "2.79",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SPECIAL ® Folhado de Salmão com Molho Sortido;",
+      "preco": "7.99",
+      "preco_unidade": "11,41€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SPECIAL ® Pizza Gourmet Sortido: carbonara trufada ou burrata e pesto;",
+      "preco": "3.79",
+      "preco_unidade": "10,53€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "GOLDEN SEAFOOD ® Filetes de Peixe Sortido: bordalesa, brócolos ou crocante;",
+      "preco": "3.29",
+      "preco_unidade": "8,23€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "LEVA 2 POR 5€ FLETE ® Pão de Queijo",
+      "preco": "2.50",
+      "preco_unidade": "5,00€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Pastel de Nata *PVP unitário na compra de 4 unidades LEVA 4 POR 1€",
+      "preco": "0.25",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": ". GRESSO Leite Meio-gordo",
+      "preco": "0.87",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "COMPRA AO MELHOR PREÇO TODOS OS DIAS MATINAL Leite Meio-gordo",
+      "preco": "1.00",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° VIGOR Leite Meio-gordo",
+      "preco": "1.00",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° VAQUEIRO Creme Vegetal",
+      "preco": "1.43",
+      "preco_unidade": "5,72€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° MIMOSA Manteiga com Sal",
+      "preco": "2.19",
+      "preco_unidade": "8,76€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Gordura",
+      "preco": "2.45",
+      "preco_unidade": "12,25€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "CADA QUEIJO C ° LIMIANO Queijo Flamengo Fatias",
+      "preco": "2.35",
+      "preco_unidade": "11,75€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° CASTELÕES Queijo de Prato Meio-gordo",
+      "preco": "5.99",
+      "preco_unidade": "11,98€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° LACTIMONTE Queijo Curado PACK DE 4",
+      "preco": "2.39",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Unidade",
+      "preco": "3.49",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "DESCONTO NESTLÉ Cereais Nesquik",
+      "preco": "1.99",
+      "preco_unidade": "6,63€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "16 porções C ° A VACA QUE RI Queijo Fundido Light",
+      "preco": "2.95",
+      "preco_unidade": "11,80€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° A VACA QUE RI Queijo Fundido com Palitos",
+      "preco": "1.99",
+      "preco_unidade": "14,21€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "BLÉDINA Saqueta de Fruta Maçã e Banana/ Maçã e Pera/ Frutos Variados",
+      "preco": "0.69",
+      "preco_unidade": "8,12€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "TUC Bolacha Cracker",
+      "preco": "0.99",
+      "preco_unidade": "9,90€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "NOBRE Salsichas Frankfurt Peso: líquido 350 g; escorrido 200 g;",
+      "preco": "1.39",
+      "preco_unidade": "6,95€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "CONDI Preparado em Pó Mousse de Chocolate",
+      "preco": "1.79",
+      "preco_unidade": "11,93€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "CONDI Gelatina em Pó Amora Zero",
+      "preco": "1.04",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "CONDI Gelatina em Pó Morango",
+      "preco": "1.29",
+      "preco_unidade": "11,32€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": ". MARTINI Aperitivo Rosso",
+      "preco": "8.49",
+      "preco_unidade": "11,32€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "COMPRA AO MELHOR PREÇO TODOS OS DIAS MONTE VELHO Vinho Branco/ Tinto",
+      "preco": "3.49",
+      "preco_unidade": "4,65€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "BOCA DOCE Pudim de Caramelo/ Baunilha",
+      "preco": "0.59",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "NESTLÉ Bebida Solúvel Tofina de Cevada, Chicória e Café",
+      "preco": "2.89",
+      "preco_unidade": "14,45€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "30 cápsulas",
+      "preco": "3.19",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "30 cápsulas",
+      "preco": "3.19",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Suplemento alimentar; 60 cápsulas",
+      "preco": "5.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Suplemento alimentar; 20 pastilhas",
+      "preco": "2.69",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "0.84",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Pack de 4 + 2",
+      "preco": "4.39",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "DESCONTO ROMEO ® Comida Húmida para Cão Sortido;",
+      "preco": "0.69",
+      "preco_unidade": "2,30€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "100/",
+      "preco": "0.79",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "ROMEO ® Ração Premium para Cães Adultos de Raças Pequenas",
+      "preco": "3.99",
+      "preco_unidade": "2,00€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "PURINA ONE Ração para Gato Adulto Esterilizado Sortido;",
+      "preco": "5.61",
+      "preco_unidade": "7,01€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "CATISFACTIONS Snack para Gato Adulto com Salmão",
+      "preco": "1.53",
+      "preco_unidade": "25,50€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "recheio de leite, frango à la panna cotta, pato em gelatina ou carne de caça em gelatina;",
+      "preco": "0.39",
+      "preco_unidade": "3,90€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "​ ​2.99 -20 %",
+      "preco": "2.19",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": ". C ° GOURMET FINEST CUISINE ® Alheira de Presunto",
+      "preco": "1.99",
+      "preco_unidade": "11,06€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "TAL SABE MAIS A NATAL C ° GOURMET FINEST CUISINE ® Cesto de Mini Queijos de Seia PACK DE 2",
+      "preco": "2.79",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° SPECIAL ® Queijo Cremoso com Especiarias para o Forno",
+      "preco": "3.99",
+      "preco_unidade": "17,35€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° SPECIAL ® Queijo Burrata para Forno",
+      "preco": "4.99",
+      "preco_unidade": "31,19€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "GOURMET FINEST CUISINE ® Bacon",
+      "preco": "3.39",
+      "preco_unidade": "22,60€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° GOURMET FINEST CUISINE ® Salsicha",
+      "preco": "3.79",
+      "preco_unidade": "12,63€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° GOURMET FINEST CUISINE ® Salmão Fumado em Fatias Longas",
+      "preco": "3.99",
+      "preco_unidade": "39,90€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "GOURMET FINEST CUISINE ® Batatas Rosti em Estrela",
+      "preco": "2.99",
+      "preco_unidade": "4,98€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "DESCONTO PORTA D'ARMAS ® Vinho Tinto DOC Região: Dão;",
+      "preco": "3.49",
+      "preco_unidade": "4,65€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SPECIAL ® Patês Sortido;",
+      "preco": "2.29",
+      "preco_unidade": "16,36€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SALDOMAR Flor de Sal",
+      "preco": "2.99",
+      "preco_unidade": "14,95€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "PAPA FIGOS Vinho Tinto DOC Região: Douro;",
+      "preco": "5.99",
+      "preco_unidade": "7,99€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "HERDADE DE CATAPEREIRO Vinho Tinto Reserva",
+      "preco": "3.49",
+      "preco_unidade": "4,65€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "HEREDIS Vinho Tinto DOC Origem: Langhe, Itália; Castas Nebbiolo;",
+      "preco": "5.99",
+      "preco_unidade": "7,99€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "1 GANCIA Espumante Asti DOCG Origem: Itália;",
+      "preco": "6.49",
+      "preco_unidade": "8,65€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "VIA 76 Vinho Tinto Bio Primitivo IGT Origem: Puglia, Itália;",
+      "preco": "3.99",
+      "preco_unidade": "5,32€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": ". ATELIER DO DOCE Cornucópias de Alcobaça",
+      "preco": "9.99",
+      "preco_unidade": "23,79€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SABE MAIS A NATAL C ° GOURMET FINEST CUISINE ® Cheesecake Pistácio/ Butter Cookie Sortido;",
+      "preco": "3.19",
+      "preco_unidade": "17,72€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° SPECIAL ® Cheesecake Speculoos/ Chocolate Nougat Sortido;",
+      "preco": "2.99",
+      "preco_unidade": "18,12€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Bolo de Laranja",
+      "preco": "3.49",
+      "preco_unidade": "6,98€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Ovos Moles de Aveiro",
+      "preco": "3.79",
+      "preco_unidade": "25,27€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Broinhas de Ovos Moles",
+      "preco": "4.19",
+      "preco_unidade": "16,76€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SABORES DE PORTUGAL Cavacas/ Beijinhos da Aldeia",
+      "preco": "1.99",
+      "preco_unidade": "15,55€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "DESCONTO LAY'S Batatas Fritas Gourmet Original",
+      "preco": "1.69",
+      "preco_unidade": "9,94€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "GOURMET FINEST CUISINE ® Tâmaras",
+      "preco": "2.99",
+      "preco_unidade": "9,97€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "TRADER JOE'S ® Ameixas Secas sem Caroço",
+      "preco": "1.99",
+      "preco_unidade": "7,96€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "TRADER JOE'S ® Amêndoas Torradas",
+      "preco": "1.99",
+      "preco_unidade": "9,95€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "ROYAL Fermento",
+      "preco": "1.59",
+      "preco_unidade": "14,07€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "BRANCA DE NEVE Farinha",
+      "preco": "1.39",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "MAIZENA Farinha Fina de Milho",
+      "preco": "3.39",
+      "preco_unidade": "4,84€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "PRÉSIDENT Chantilly",
+      "preco": "2.69",
+      "preco_unidade": "10,76€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "MIMOSA Nata Cremosa",
+      "preco": "0.91",
+      "preco_unidade": "4,55€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SWEET LAND ® Gomas de Natal Sortido;",
+      "preco": "1.69",
+      "preco_unidade": "11,27€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "12.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "5.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "2 PARES",
+      "preco": "2.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "19.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "14.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "PACK DE 2",
+      "preco": "5.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade Mais cores",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "2 PARES",
+      "preco": "3.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "2 PARES UP2FASHION ® Meias de Lã Tamanhos: 35/38-43/46",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "11.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "13.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "1 par",
+      "preco": "2.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "1 par CONJUNTO",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "1 par",
+      "preco": "11.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "1 par",
+      "preco": "19.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Mais cores CROFTON ® Copos/ Canecas Térmicas Sortido; em vidro",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade Medidas aprox.: 50 x 50 cm",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Mais cores HOME CREATION ® Almofadas Decorativas Unidade",
+      "preco": "7.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "14.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade 18",
+      "preco": "2.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "HOME CREATION ® Maxi Velas Perfumadas Sortido; tempo de chama aprox.: 4-8 h CONJUNTO",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "odos de vibração; bateria de 2000 mAh; função de calor; unidade Ajustável em altura APENAS",
+      "preco": "19.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Unidade Mudança de cor",
+      "preco": "24.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "15.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Forma variável 4 em 1 CONJUNTO DE 2",
+      "preco": "7.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "7.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "14.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Mix de Frutos Vermelhos",
+      "preco": "5.99",
+      "preco_unidade": "14,98€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": ") embalado",
+      "preco": "1.19",
+      "preco_unidade": "4,76€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Cogumelos Marron Laminados",
+      "preco": "1.89",
+      "preco_unidade": "7,56€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "GARDENLINE ® Bromélia Vaso",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Monstera Vaso",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "o em Vácuo *Face ao PVP/kg do formato regular, sempre disponível A - P 2 R 0 O V % EIT * A",
+      "preco": "3.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Salsicha Brasileira",
+      "preco": "2.69",
+      "preco_unidade": "6,73€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Pão de Queijo *PVP unitário na compra de 10 unidades LEVA 10 POR 2€",
+      "preco": "0.20",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Pão de Rio Maior",
+      "preco": "1.00",
+      "preco_unidade": "2,22€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "IAL ® Molho de Tomate Cherry para Massa Sortido: com puttanesca, ricotta ou cherry e alho;",
+      "preco": "1.99",
+      "preco_unidade": "7,65€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Unidade",
+      "preco": "7.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "GOURMET FINEST CUISINE ® Sortido de Enchidos",
+      "preco": "1.59",
+      "preco_unidade": "7,95€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° GOURMET FINEST CUISINE ® Presunto de Porco Preto",
+      "preco": "3.69",
+      "preco_unidade": "73,80€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° SPECIAL ® Queijo de Ovelha Sortido: com pesto ou alho negro;",
+      "preco": "3.39",
+      "preco_unidade": "16,95€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SPECIAL ® Patês Sortido: ganso ou costeleta com Foi Gras;",
+      "preco": "3.39",
+      "preco_unidade": "18,83€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "C ° GOURMET FINEST CUISINE ® Kit Brioche Sortido;",
+      "preco": "3.79",
+      "preco_unidade": "18,05€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SPECIAL ® Batatas Fritas com Sabores Sortido;",
+      "preco": "1.19",
+      "preco_unidade": "7,93€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "DESCONTO Receita com massa mãe SPECIAL ® Panettone Clássico Premium Unidade 1 KG",
+      "preco": "7.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SPECIAL ® Gressinos Sortido: cebola caramelizada, azeite virgem extra ou caril;",
+      "preco": "1.49",
+      "preco_unidade": "9,31€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SPECIAL ® Mini Crackers Sortido: alho negro ou pimentão fumado com sementes de sésamo;",
+      "preco": "1.19",
+      "preco_unidade": "9,92€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SPECIAL ® Creme de Pistácio",
+      "preco": "2.39",
+      "preco_unidade": "11,95€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SPECIAL ® Mini Marmeladas Sortido; 129/",
+      "preco": "2.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "MOSER ROTH ® Bombons de Chocolate com Recheio Sortido;",
+      "preco": "2.39",
+      "preco_unidade": "15,93€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SEASONS BEST ® Dinheiro de Chocolate",
+      "preco": "1.59",
+      "preco_unidade": "12,23€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SEASONS BEST ® Corações Recheados com Cobertura de Choco- late Preto",
+      "preco": "2.69",
+      "preco_unidade": "8,97€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "o. 1 Seja responsável, beba com moderação. LA ENFERMA Vinho Tinto DO Toro Origem: Espanha;",
+      "preco": "3.59",
+      "preco_unidade": "4,79€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": ". LAY'S Batatas Fritas Mediterrâneas",
+      "preco": "1.44",
+      "preco_unidade": "10,29€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "FIM DE SEMANA THE RUSTIK BAKERY Pão Rústico com Massa Mãe/ de Cereais",
+      "preco": "2.89",
+      "preco_unidade": "7,23€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "PITÉU Filetes de Anchovas em Azeite Peso: líquido 80 g; escorrido 41 g;",
+      "preco": "2.91",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "OLIVEIRA DA SERRA Azeite Virgem Extra Ouro",
+      "preco": "6.19",
+      "preco_unidade": "8,25€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "LANDBECK ® Sticks Proteicos",
+      "preco": "1.29",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "TRADER JOE'S ® Chips de Banana",
+      "preco": "1.69",
+      "preco_unidade": "11,27€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "BISCOTTO ® Bolachas Chia/ Clássicas Sortido;",
+      "preco": "1.99",
+      "preco_unidade": "9,95€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "MCVITIE'S Bolachas de Gengibre",
+      "preco": "1.69",
+      "preco_unidade": "6,76€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "BISCOTTO ® Mix de Bolachas",
+      "preco": "4.59",
+      "preco_unidade": "9,18€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "DESCONTO NACIONAL Bolachas Cookies Tradicionais",
+      "preco": "0.99",
+      "preco_unidade": "6,60€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": ".85 NACIONAL Bolachas Minecraft de Chocolate/ Cereais",
+      "preco": "1.49",
+      "preco_unidade": "12,42€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "BISCOTTO ® Bolachas de Manteiga Dinamar- quesas",
+      "preco": "5.49",
+      "preco_unidade": "7,32€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "CHOCEUR ® Folhinhas de Chocolate Sortido;",
+      "preco": "2.79",
+      "preco_unidade": "22,32€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "MARQUÊS DE BORBA Vinho Tinto Vinhas Velhas DOC Região: Alentejo;",
+      "preco": "14.99",
+      "preco_unidade": "19,99€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Licor Estilo Chocolate do Dubai",
+      "preco": "7.99",
+      "preco_unidade": "11,41€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "MACIEIRA Licor Cream Caramelo Salgado",
+      "preco": "13.99",
+      "preco_unidade": "19,99€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "o de stock limitado. 1 Seja responsável, beba com moderação. BASTEI Licor de Ovos Sortido;",
+      "preco": "7.99",
+      "preco_unidade": "11,41€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "30-",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "PACK DE 2",
+      "preco": "2.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Pack de 20",
+      "preco": "3.19",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "100/",
+      "preco": "2.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "MULTINORM ® Compressa/ Cinto Sortido; pack de 8-12 XXL",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Unidade",
+      "preco": "1.89",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Pack de 8",
+      "preco": "3.19",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "ina C e Zinco Sortido: suplemento alimentar em pó com sabor a gengibre e laranja ou limão;",
+      "preco": "2.99",
+      "preco_unidade": "29,90€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "V-GUMMIES Gomas para o Sono com Melatonina Suplemento alimentar com sabor a amora;",
+      "preco": "5.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "CADA ROLO SOLO ® Papel Higiénico Perfumado 3 folhas PACK DE 12",
+      "preco": "3.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "nk Flowers, Aqua Touch ou Purple Lotus; 100 doses AJAX Lava Tudo Concentrado Reconfortante",
+      "preco": "1.99",
+      "preco_unidade": "2,65€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Unidade",
+      "preco": "7.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Pack de 4",
+      "preco": "7.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "​ 9.99 -29 %",
+      "preco": "6.69",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "PVPR",
+      "preco": "2.19",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": ") PACK DE 2",
+      "preco": "1.99",
+      "preco_unidade": "3,98€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "VILEDA Recarga Esfregona Suave Pack de 2",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Textura suave BRIBON Areia Aglomerante Vegetal de Mandioca",
+      "preco": "4.99",
+      "preco_unidade": "0,83€/L",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Vestido para Criança Tamanhos: 98/104-122/128 CONJUNTO",
+      "preco": "7.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Pijama para Criança Tamanhos: 98/104-122/128 CONJUNTO",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade Mais cores",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "PACK DE 2",
+      "preco": "5.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "1 par 2 PARES",
+      "preco": "2.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "1 par",
+      "preco": "14.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sortido",
+      "preco": "14.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade Medidas aprox.: 39 x 39 x 39 cm",
+      "preco": "5.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Variantes HOME CREATION ® Cadeira em Peluche Sortido; unidade",
+      "preco": "19.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "aprox.: 25 x 25 x 19 cm Variantes Almofada e Manta para Criança Sortido + 3 anos CONJUNTO",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Variantes HOME CREATION ® Cesto para Brinquedos Sortido; unidade Porta-chaves",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "17.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "artigos desta página são de stock limitado. TOYLINO ® Mini Peluches Sortido; conjunto de 2",
+      "preco": "4.49",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Unidade Mais cores",
+      "preco": "19.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade Aprox.: 32 peças",
+      "preco": "44.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "23.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "39.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "+ 2 anos TOYLINO ® Brinquedos Sensoriais Montessori Sortido; unidade Variantes",
+      "preco": "19.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Variantes + 18 meses TOYLINO ® Caixa com Figuras Unidade",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "7.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "5.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "7.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "12.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "14.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "1 par",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "1 par",
+      "preco": "11.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "1 par",
+      "preco": "8.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Copos Sortido",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Palhinhas Reutilizáveis Sortido PACK DE 4",
+      "preco": "14.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Variantes UNIDADE/ CONJUNTO",
+      "preco": "1.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "2.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "3.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "CONJUNTO",
+      "preco": "1.49",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "HOME CREATION ® Velas de Festa Sortido UNIDADE/ CONJUNTO",
+      "preco": "1.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Unidade",
+      "preco": "17.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "49.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "+ 10 anos CONJUNTO DE 3",
+      "preco": "5.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "unidade",
+      "preco": "11.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Unidade",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Isqueiro de Temporada/ Queimador Universal Sortido UNIDADE/ CONJUNTO",
+      "preco": "2.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "sta página são de stock limitado. PACK DE 20 ENERGIZER Pilhas Alcalinas Sortido: AA ou AAA",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "18.",
+      "preco": "12.54",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "CADA OVO CAMPÓNIOS Ovos do Solo Classe L PACK DE 18",
+      "preco": "3.75",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Bolo Rei",
+      "preco": "3.99",
+      "preco_unidade": "6,65€/KG",
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "175-",
+      "preco": "3.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Unidade XXL",
+      "preco": "2.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Unidade",
+      "preco": "47.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Unidade",
+      "preco": "47.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-21",
+      "valido_ate": "2026-12-27"
+    }
+  ]
+}
