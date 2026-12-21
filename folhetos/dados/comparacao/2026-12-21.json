@@ -1,0 +1,393 @@
+[
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "GALLO Azeite Virgem Extra Clássico",
+        "preco_hoje": 16.49
+      },
+      "aldi": {
+        "nome": "SENHOR DO LAGAR ® Azeite Virgem Extra Clássico",
+        "preco_hoje": 2.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 13.5,
+    "poupanca_pct": 81.9,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 90.3225806451613
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Pato Confitado Fresco",
+        "preco_hoje": 12.99
+      },
+      "aldi": {
+        "nome": "IAL ® Batatas Fritas Extra- crocantes Sortido: pato confitado ou queijo azul, nozes e mel;",
+        "preco_hoje": 1.19
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 11.8,
+    "poupanca_pct": 90.8,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 80.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "RIBERALVES Bacalhau em Lombos Gourmet 12 Meses de Cura",
+        "preco_hoje": 29.49
+      },
+      "aldi": {
+        "nome": "GOURMET FINEST CUISINE ® Lombos de Bacalhau",
+        "preco_hoje": 21.49
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 8.0,
+    "poupanca_pct": 27.1,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 77.61194029850746
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "ESPORÃO Azeite Virgem Extra",
+        "preco_hoje": 8.69
+      },
+      "aldi": {
+        "nome": "tas Sortido: azeite virgem extra, azeitonas negras, cebola caramelizada ou passas e figos;",
+        "preco_hoje": 1.19
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 7.5,
+    "poupanca_pct": 86.3,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 82.6086956521739
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Sempre disponível FUMADINHO Presunto Reserva 9 Meses",
+        "preco_hoje": 9.75
+      },
+      "aldi": {
+        "nome": "DAMATTA Presunto Reserva",
+        "preco_hoje": 2.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 6.76,
+    "poupanca_pct": 69.3,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 80.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "GLEBA Bolo Rainha",
+        "preco_hoje": 9.99
+      },
+      "aldi": {
+        "nome": "Bolo-rainha de Chocolate",
+        "preco_hoje": 3.79
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 6.2,
+    "poupanca_pct": 62.1,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 78.57142857142857
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "MIMOSA Leite Meio-gordo Pack 8x1 L 1 L =",
+        "preco_hoje": 6.89
+      },
+      "aldi": {
+        "nome": ". MIMOSA Leite Meio-gordo",
+        "preco_hoje": 0.89
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 6.0,
+    "poupanca_pct": 87.1,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 95.83333333333333
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "RIBERALVES Bacalhau Posta do Lombo 4 Meses de Cura",
+        "preco_hoje": 15.99
+      },
+      "aldi": {
+        "nome": "TESOUROS DO MAR ® Lombo de Bacalhau",
+        "preco_hoje": 11.49
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 4.5,
+    "poupanca_pct": 28.1,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 75.47169811320755
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Mini Bolo Rainha",
+        "preco_hoje": 2.99
+      },
+      "aldi": {
+        "nome": "Bolo-rainha",
+        "preco_hoje": 5.99
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 3.0,
+    "poupanca_pct": 50.1,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "DELUXE Bolo Rei Entrançado",
+        "preco_hoje": 6.49
+      },
+      "aldi": {
+        "nome": "Bolo-rei",
+        "preco_hoje": 3.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 2.5,
+    "poupanca_pct": 38.5,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "BELBAKE Açúcar Branco XXL",
+        "preco_hoje": 2.39
+      },
+      "aldi": {
+        "nome": "LA VILLA ® Açúcar Branco",
+        "preco_hoje": 0.8
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 1.59,
+    "poupanca_pct": 66.5,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 76.59574468085106
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Sempre disponível DA MINHA TERRA Chouriço de Lamego",
+        "preco_hoje": 1.99
+      },
+      "aldi": {
+        "nome": "Chouriço de Peru",
+        "preco_hoje": 3.49
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 1.5,
+    "poupanca_pct": 43.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 81.48148148148148
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Sempre disponível Pão de Ló Tradicional",
+        "preco_hoje": 4.85
+      },
+      "aldi": {
+        "nome": "ROLO Pão de Ló",
+        "preco_hoje": 3.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.86,
+    "poupanca_pct": 17.7,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 78.26086956521739
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Sempre disponível Preparado de Carne Picada de Bovino",
+        "preco_hoje": 11.69
+      },
+      "aldi": {
+        "nome": "Preparado de Carne Picada de Bovino",
+        "preco_hoje": 10.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.7,
+    "poupanca_pct": 6.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "COMPAL Néctar Vital Equilíbrio Manga Laranja",
+        "preco_hoje": 1.35
+      },
+      "aldi": {
+        "nome": "COMPAL Néctar Laranja do Algarve",
+        "preco_hoje": 1.79
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 0.44,
+    "poupanca_pct": 24.6,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 79.24528301886792
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "OS CONSUMIDORES** EM **Sabe mais na capa do folheto. QUINTA DE JUGAIS Chouriço Tradicional",
+        "preco_hoje": 2.29
+      },
+      "aldi": {
+        "nome": "QUINTA DE JUGAIS Chouriço Serrano",
+        "preco_hoje": 2.09
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.2,
+    "poupanca_pct": 8.7,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 86.20689655172414
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "LUSO Água Mineral",
+        "preco_hoje": 1.79
+      },
+      "aldi": {
+        "nome": "ASSIM O NATAL SABE MAIS A NATAL LUSO Água Mineral",
+        "preco_hoje": 1.99
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 0.2,
+    "poupanca_pct": 10.1,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  },
+  {
+    "produtos": {
+      "aldi": {
+        "nome": "NACIONAL Farinha sem Fermento T55",
+        "preco_hoje": 0.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 76.19047619047619
+    }
+  },
+  {
+    "produtos": {
+      "aldi": {
+        "nome": "C ° PLANTA Creme Vegetal",
+        "preco_hoje": 2.54
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 95.23809523809524
+    }
+  },
+  {
+    "produtos": {
+      "aldi": {
+        "nome": "Mix de Frutos Vermelhos",
+        "preco_hoje": 4.49
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": {
+      "loja": "lidl",
+      "preco": 1.43,
+      "a_partir_de": "2026-12-26"
+    },
+    "pontuacoes_correspondencia": {
+      "aldi": 82.05128205128204
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "na capa do folheto. Um prazer requintado vale mesmo a pena. DELUXE Peru Inteiro com Miúdos",
+        "preco_hoje": 4.49
+      },
+      "aldi": {
+        "nome": "Peru Inteiro com Miúdos",
+        "preco_hoje": 4.49
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  }
+]

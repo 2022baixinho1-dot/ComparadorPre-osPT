@@ -1,0 +1,360 @@
+{
+  "data_execucao": "2026-12-21",
+  "categoria": "fim-de-semana",
+  "folheto": "A partir de 26/12",
+  "valido_de": "2026-12-26",
+  "valido_ate": "2026-12-27",
+  "total_produtos": 50,
+  "produtos": [
+    {
+      "nome": "Sempre disponível FUMADINHO Fiambre da Perna Extra Finíssimo",
+      "preco": "1.99",
+      "preco_unidade": "7,93€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "e promoções válidas pelo período indicado nos artigos assinalados, salvo erro tipográfico.",
+      "preco": "3.29",
+      "preco_unidade": null,
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Por cada compra acumulas pontos que valem produtos e cupões monetários Almôndegas de Porco",
+      "preco": "3.29",
+      "preco_unidade": "6,37€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível MILBONA Iogurte Líquido Morango/ Morango- Banana",
+      "preco": "1.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível FUMADINHO Fiambre da Perna Extra Finíssimo",
+      "preco": "1.29",
+      "preco_unidade": "7,93€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível CHEF SELECT Cheeseburger de Bovino",
+      "preco": "1.75",
+      "preco_unidade": "7,66€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível",
+      "preco": "1.00",
+      "preco_unidade": "4,53€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "-5€",
+      "preco": "6.49",
+      "preco_unidade": "6,49€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível Medalhões de Pescada Sem Pele",
+      "preco": "6.99",
+      "preco_unidade": "6,99€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível Baguete Rústica Unid. 250 g 1 kg =",
+      "preco": "0.49",
+      "preco_unidade": "1,96€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível Maçã Fuji Nacional",
+      "preco": "2.19",
+      "preco_unidade": "1,46€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Kiwi Nacional",
+      "preco": "2.39",
+      "preco_unidade": null,
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível Hambúrguer de Peru 4 Queijos e Bacon",
+      "preco": "1.65",
+      "preco_unidade": "7,17€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível Picanha Reino Unido/ Escocia/ Irlanda",
+      "preco": "2.49",
+      "preco_unidade": "2,49€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível Garoupa em Posta",
+      "preco": "15.99",
+      "preco_unidade": "15,99€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "OCEAN SEA Posta de Maruca",
+      "preco": "9.59",
+      "preco_unidade": "9,59€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível OCEAN SEA Peixe Espada Preto à Posta",
+      "preco": "6.99",
+      "preco_unidade": "9,99€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível Medalhões de Pescada Sem Pele",
+      "preco": "6.99",
+      "preco_unidade": "6,99€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "s lojas Lidl. *Face ao produto sempre disponível. 552/2026 - T.P. SUNNY DELIGHT Califórnia",
+      "preco": "1.99",
+      "preco_unidade": "1,59€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "DR. OETKER Pizza Pepperoni Salame",
+      "preco": "3.79",
+      "preco_unidade": "11,84€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "YOGGI Iogurte Líquido Cremoso Pack 4x160 g 1 kg =",
+      "preco": "1.79",
+      "preco_unidade": "2,80€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível CHEF SELECT Pizza Barbecue",
+      "preco": "2.30",
+      "preco_unidade": "5,54€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Poupa ainda mais com Lidl Plus de poupança semanal 70€ PLANTA Creme Vegetal Sabor Manteiga",
+      "preco": "2.95",
+      "preco_unidade": "7,38€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "folheto. LET'S HAVE A PARTY! Tortilla Chips Nas variedades: Chili, Barbecue, Sal ou Queijo",
+      "preco": "1.59",
+      "preco_unidade": "4,24€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "LET'S HAVE A PARTY! Biscoitos da Sorte",
+      "preco": "1.59",
+      "preco_unidade": null,
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "KONG STRONG Bebida Energética XXL",
+      "preco": "0.79",
+      "preco_unidade": "1,58€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "LET'S HAVE A PARTY! Aperitivos de Pimento",
+      "preco": "3.29",
+      "preco_unidade": "10,97€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "LET'S HAVE A PARTY! Mini Folhados",
+      "preco": "3.29",
+      "preco_unidade": "7,72€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "ET'S HAVE A PARTY! Cocktail sem Álcool Sex on the Beach/ Mojito/ Blue Curaçao/ Pina Colada",
+      "preco": "0.89",
+      "preco_unidade": "2,70€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "LET'S HAVE A PARTY! Espumas Doces",
+      "preco": "1.49",
+      "preco_unidade": "9,13€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SOLEVITA Mojito sem Álcool",
+      "preco": "1.29",
+      "preco_unidade": "1,72€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SOLEVITA Blub Blub Refrigerante de Morango/ Pêssego",
+      "preco": "2.59",
+      "preco_unidade": "3,45€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "L 1 L =",
+      "preco": "7.99",
+      "preco_unidade": "4,04€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Crostoli Ricciole",
+      "preco": "3.89",
+      "preco_unidade": "15,56€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "AVELEDA Vinho Verde Branco Loureiro Alvarinho",
+      "preco": "3.99",
+      "preco_unidade": "5,32€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível ADEGA DE BORBA Vinho Tinto Alentejo DOC",
+      "preco": "2.89",
+      "preco_unidade": "3,85€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível CR&F Aguardente Reserva",
+      "preco": "18.49",
+      "preco_unidade": "26,41€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível MARTINI Rosso",
+      "preco": "8.39",
+      "preco_unidade": "11,19€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível MURGANHEIRA Espumante Meio Seco Reserva",
+      "preco": "10.99",
+      "preco_unidade": "14,65€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "FRANZISKANER Cerveja Preta",
+      "preco": "2.09",
+      "preco_unidade": "4,18€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "SCHWEPPES Ginger Ale/ Pink Zero",
+      "preco": "1.69",
+      "preco_unidade": null,
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "FANTA Laranja",
+      "preco": "0.99",
+      "preco_unidade": "0,66€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível COMPAL VITAL Néctar Frutos Vermelhos",
+      "preco": "1.43",
+      "preco_unidade": null,
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "algumas lojas Lidl. *Face ao produto sempre disponível. 952/2026 - T.P. Moda e Acessórios",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "PVP 2025 -13% 2.29",
+      "preco": "7.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "PARKSIDE Aspirador de Líquidos/ Pó 25 L",
+      "preco": "59.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "-5€",
+      "preco": "54.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "Sempre disponível Picanha Reino Unido/ Escocia/ Irlanda",
+      "preco": "17.99",
+      "preco_unidade": "7,17€/KG",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "LET'S HAVE A PARTY! Espumas Doces",
+      "preco": "2.89",
+      "preco_unidade": "2,70€/L",
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    },
+    {
+      "nome": "aço inoxidável com evacuador para águas residuais PARKSIDE Aspirador de Líquidos/ Pó 25 L",
+      "preco": "59.99",
+      "preco_unidade": null,
+      "valido_de": "2026-12-26",
+      "valido_ate": "2026-12-27"
+    }
+  ]
+}
