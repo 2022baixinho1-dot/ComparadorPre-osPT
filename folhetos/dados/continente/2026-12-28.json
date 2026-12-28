@@ -1,0 +1,21 @@
+{
+  "data_execucao": "2026-12-28",
+  "url_folheto": "https://folhetos.continente.pt/2026/12/semanal-52-5bm5/",
+  "total_produtos": 2,
+  "produtos": [
+    {
+      "nome": "GELADO OLÁ PERNA PAU/ CALIPPO SUPER MIX/ HARIBO PUSH UP",
+      "preco": "2,99",
+      "preco_unidade": "0,50€/UNID",
+      "valido_de": "2026-12-28",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "VINHO PERIQUITA ALICANTE BOUSCHET/ SAUVIGNON BLANC, PENÍNSULA DE SETÚBAL, TINTO/ SAUVIGNON",
+      "preco": "3,99",
+      "preco_unidade": "5,32€/L",
+      "valido_de": "2026-12-28",
+      "valido_ate": "2027-01-03"
+    }
+  ]
+}

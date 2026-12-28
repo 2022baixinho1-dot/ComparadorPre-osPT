@@ -1,0 +1,248 @@
+{
+  "data_execucao": "2026-12-28",
+  "categoria": "fim-de-semana",
+  "folheto": "A partir de 02/01",
+  "valido_de": "2027-01-02",
+  "valido_ate": "2027-01-03",
+  "total_produtos": 34,
+  "produtos": [
+    {
+      "nome": "Sempre disponível Bife de Peru",
+      "preco": "1.25",
+      "preco_unidade": "1,25€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "as lojas Lidl. *Face ao produto sempre disponível. 353/2026 - T.P. Frango do Campo Partido",
+      "preco": "1.69",
+      "preco_unidade": "1,69€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível MILBONA Manteiga Light com Sal",
+      "preco": "3.09",
+      "preco_unidade": "6,36€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível CASTELÕES Queijo às Fatias sem Lactose Pack 2x150 g 1 kg =",
+      "preco": "1.59",
+      "preco_unidade": "11,97€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível MILBONA Pudim com Proteína Chocolate",
+      "preco": "1.25",
+      "preco_unidade": "3,75€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível MILHAFRE Queijo às Fatias",
+      "preco": "0.75",
+      "preco_unidade": "9,95€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível",
+      "preco": "1.09",
+      "preco_unidade": null,
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível MIMOSA Leite com Chocolate Pack 4x200 ml 1 L =",
+      "preco": "1.79",
+      "preco_unidade": "2,00€/L",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "OCEAN SEA Tiras de Pota",
+      "preco": "3.59",
+      "preco_unidade": "5,13€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível CAMPO LARGO Arroz Carolino",
+      "preco": "0.89",
+      "preco_unidade": null,
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Costeletas do Cachaço de Porco",
+      "preco": "9130204.69",
+      "preco_unidade": "9130204,69€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Poupa ainda mais com Lidl Plus de poupança semanal 54€ OCEAN SEA Pescada do Chile à Posta",
+      "preco": "3.59",
+      "preco_unidade": "5,13€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível Strogonoff de Frango",
+      "preco": "7.49",
+      "preco_unidade": "7,49€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível Bife de Peru",
+      "preco": "8.19",
+      "preco_unidade": "8,19€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível OCEAN SEA Bife de Atum",
+      "preco": "4.45",
+      "preco_unidade": "12,36€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "jas Lidl. *Face ao produto sempre disponível. 4 53/2026 - T.P. CHEF SELECT Crepes Chineses",
+      "preco": "1.99",
+      "preco_unidade": "4,98€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "MILBONA Iogurte Líquido Sabores Morango Pack 4x160 g 1 kg =",
+      "preco": "1.15",
+      "preco_unidade": "1,80€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível CHEF SELECT Cappelletti com Carne",
+      "preco": "1.99",
+      "preco_unidade": "3,98€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível MILBONA Mozzarella Mini",
+      "preco": "1.25",
+      "preco_unidade": "10,00€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível FUMADINHO Bacon Fatiado Finíssimo Original/ com Alho e Pimenta",
+      "preco": "1.59",
+      "preco_unidade": "10,60€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "nº6968 Atum em Azeite",
+      "preco": "1.10",
+      "preco_unidade": "4,02€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "CAMPO LARGO Arroz Carolino",
+      "preco": "0.89",
+      "preco_unidade": null,
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "lojas Lidl. *Face ao produto sempre disponível. 6 53/2026 - T.P. W5 Lava Tudo SPA/ Lavanda",
+      "preco": "4.39",
+      "preco_unidade": "0,40€/L",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível FLORALYS Rolo de Cozinha Maxi Folha Dupla Unid.",
+      "preco": "2.39",
+      "preco_unidade": null,
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "vale a pena saber do Lidl quero SUBSCREVER Isto sim, é uma newsletter Ferramentas e Jardim",
+      "preco": "39.99",
+      "preco_unidade": null,
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "PARKSIDE Conjunto de Chaves de Caixa",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "PARKSIDE Projetor LED",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível Maçã Golden Nacional",
+      "preco": "1.05",
+      "preco_unidade": "5,13€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sempre disponível Maçã Golden Nacional",
+      "preco": "0.89",
+      "preco_unidade": "5,13€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Maçã Golden Nacional",
+      "preco": "0.29",
+      "preco_unidade": "0,29€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Poupa ainda mais com Lidl Plus de poupança semanal 54€ OCEAN SEA Pescada do Chile à Posta",
+      "preco": "5.69",
+      "preco_unidade": "5,69€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Poupa ainda mais com Lidl Plus de poupança semanal 54€ OCEAN SEA Pescada do Chile à Posta",
+      "preco": "4.89",
+      "preco_unidade": "4,89€/KG",
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "2 Emissores de luz articuláveis separadamente 3 modos de iluminação PARKSIDE Projetor LED",
+      "preco": "9.99",
+      "preco_unidade": null,
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    },
+    {
+      "nome": "Sutiã sem Armação Seamless 88% poliamida, 12% elastano (CREORA™) Tam. 75B. 80B, 85B e 85C",
+      "preco": "4.99",
+      "preco_unidade": null,
+      "valido_de": "2027-01-02",
+      "valido_ate": "2027-01-03"
+    }
+  ]
+}

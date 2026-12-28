@@ -1,0 +1,245 @@
+[
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "CANEIRA/ MATISILVA Leitão Assado à Moda da Bairrada",
+        "preco_hoje": 14.99
+      },
+      "aldi": {
+        "nome": "Leitão Assado à Moda da Bairrada",
+        "preco_hoje": 7.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 7.0,
+    "poupanca_pct": 46.7,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "GORDON'S London Dry Gin",
+        "preco_hoje": 2.99
+      },
+      "aldi": {
+        "nome": "1 GREYSON'S London Dry Gin",
+        "preco_hoje": 7.59
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 4.6,
+    "poupanca_pct": 60.6,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 85.71428571428571
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "NAUTICA Salmão Fumado",
+        "preco_hoje": 5.99
+      },
+      "aldi": {
+        "nome": ".99 C° GOURMET FINEST CUISINE ® Salmão Fumado Islandês",
+        "preco_hoje": 3.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 2.0,
+    "poupanca_pct": 33.4,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 76.47058823529412
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Ovos Classe M/L",
+        "preco_hoje": 4.75
+      },
+      "aldi": {
+        "nome": "CADA OVO CAMPÓNIOS Ovos do Solo Classe M PACK DE 12",
+        "preco_hoje": 2.79
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 1.96,
+    "poupanca_pct": 41.3,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 92.85714285714286
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Camarão Cozido 30/ 50",
+        "preco_hoje": 5.99
+      },
+      "aldi": {
+        "nome": "C° GOLDEN SEAFOOD ® Camarão Cozido 30/50",
+        "preco_hoje": 4.49
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 1.5,
+    "poupanca_pct": 25.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "produto sempre disponível. 20 53/2026 - T.P. FITA AZUL Espumante Reserva Bruto/ Meio Seco",
+        "preco_hoje": 4.75
+      },
+      "aldi": {
+        "nome": "Espumante Bruto/ Meio Seco Bairrada Reserva",
+        "preco_hoje": 5.99
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 1.24,
+    "poupanca_pct": 20.7,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 88.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Sempre disponível CHEF SELECT Rissóis de Camarão para Forno",
+        "preco_hoje": 2.39
+      },
+      "aldi": {
+        "nome": "PLENO SABOR ® Rissóis de Camarão",
+        "preco_hoje": 1.49
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.9,
+    "poupanca_pct": 37.7,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 75.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Sempre disponível CHEF SELECT Croquetes de Carne para Forno",
+        "preco_hoje": 2.39
+      },
+      "aldi": {
+        "nome": "PLENO SABOR ® Croquetes de Carne",
+        "preco_hoje": 1.69
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.7,
+    "poupanca_pct": 29.3,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 75.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Tomate Cherry Pera Nacional",
+        "preco_hoje": 2.99
+      },
+      "aldi": {
+        "nome": "Tomate Cherry",
+        "preco_hoje": 2.69
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.3,
+    "poupanca_pct": 10.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "Sempre disponível CHAMPOMY Sumo de Maçã com Gás para Crianças",
+        "preco_hoje": 3.29
+      },
+      "aldi": {
+        "nome": "CHAMPÓMY Refrigerante com Gás Maçã",
+        "preco_hoje": 2.99
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.3,
+    "poupanca_pct": 9.1,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 76.36363636363636
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "TERRA NOSTRA Leite Pastagem Meio-gordo/ Magro",
+        "preco_hoje": 0.89
+      },
+      "aldi": {
+        "nome": "GRESSO Leite Meio-gordo",
+        "preco_hoje": 0.87
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.02,
+    "poupanca_pct": 2.2,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 82.05128205128204
+    }
+  },
+  {
+    "produtos": {
+      "aldi": {
+        "nome": "C° MIMOSA Manteiga com Sal",
+        "preco_hoje": 2.19
+      }
+    },
+    "mais_barato_hoje": "aldi",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 78.04878048780488
+    }
+  },
+  {
+    "produtos": {
+      "lidl": {
+        "nome": "RAPOSEIRA Espumante de Reserva Bruto/ Doce / Meio Seco",
+        "preco_hoje": 7.99
+      },
+      "aldi": {
+        "nome": "RAPOSEIRA Espumante Doce/ Meio Seco/ Bruto Reserva",
+        "preco_hoje": 7.99
+      }
+    },
+    "mais_barato_hoje": "lidl",
+    "poupanca_eur": 0.0,
+    "poupanca_pct": 0.0,
+    "proxima_alteracao": null,
+    "pontuacoes_correspondencia": {
+      "aldi": 100.0
+    }
+  }
+]
